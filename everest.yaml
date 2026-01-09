@@ -1,0 +1,6 @@
+- DLL: bin/DoomCeleste.dll
+  Name: DoomCeleste
+  Version: 0.1.0
+  Dependencies:
+    - Name: EverestCore
+      Version: 1.5935.0

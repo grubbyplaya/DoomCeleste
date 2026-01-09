@@ -1,0 +1,5 @@
+# Doom Entity
+placements.entities.DoomCeleste/DoomEntity.tooltips.sampleProperty=A sample property for your entity.
+
+# Sample Trigger
+placements.triggers.DoomCeleste/SampleTrigger.tooltips.sampleProperty=A sample property for your trigger.

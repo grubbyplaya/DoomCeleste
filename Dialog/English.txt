@@ -1,0 +1,3 @@
+Doom_DoomCeleste= Celeste Doom
+Doom_DoomRoom= Doom
+Doom_DoomRoom_Postcard= Jump to start the game. Dash to shoot. Press the grab button to open doors. Doomguy's directional controls are mapped to Madeline's.

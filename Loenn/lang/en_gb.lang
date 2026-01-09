@@ -1,0 +1,7 @@
+# Doom Entity
+entities.DoomCeleste/DoomEntity.placements.name.normal=Doom Entity
+entities.DoomCeleste/DoomEntity.attributes.description.sampleProperty=A sample property for your entity.
+
+# Sample Trigger
+triggers.DoomCeleste/SampleTrigger.placements.name.normal=Sample Trigger
+triggers.DoomCeleste/SampleTrigger.attributes.description.sampleProperty=A sample property for your trigger.
